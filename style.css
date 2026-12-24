@@ -14,3 +14,6 @@ hr { display: none; }
 .home h1 { margin-bottom: 18px; }
 .home p { margin-top: 10px; }
 .home p a { display: block; padding: 12px 14px; border-radius: 12px; background: #15151a; color: #fff; text-decoration: none; font-weight: 600; line-height: 1.35; }
+ul { padding-left: 20px; margin-top: 8px; }
+li + li { margin-top: 10px; }
+.nav { text-align: center; font-size: 14px; margin-top: 18px; }
